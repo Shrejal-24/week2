@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My portfolio - Shrejal Bhattarai</title>
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="home.com">Home</a></li>
+      <li><a href="shortbio.com/">Short bio</a></li>
+      <li><a href="Education.com/">Education</a></li>
+      <li><a href="Interest.com/">Interest</a></li>
+      <li><a href="Contact.com/">Contact</a></li>
+      <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+    </ul>
+  </nav>
+
+  <header class="header">
+    <div class="text">
+      <h1>Hello, I'm</h1>
+      <h2>Shrejal Bhattarai</h2>
+      <p>Hi, I'm Shrejal Bhattarai. I'm a web developer and I love making beautiful websites.</p>
+      <div class="buttons">
+        <a href="#about" class="btn about-btn">About Me</a>
+        <a href="#projects" class="btn project-btn">Projects</a>
+      </div>
+    </div>
+    <div class="image">
+      <img src="myphoto.jpeg" alt="profile picture" width="345" height="445" />
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="about-section">
+      <div class="about-me">
+        <h3>About me:</h3>
+        <p>Hi, I'm Shrejal Bhattarai, a passionate web developer with a love for creating stunning and functional websites. I specialize in front-end development and UI/UX design. I enjoy turning ideas into reality through clean code and modern design.</p>
+        <p>When I'm not coding, you can find me exploring nature, playing guitar, or reading novels. I'm always open to new opportunities and collaborations, so feel free to reach out!</p>
+      </div>
+
+      <div class="skills" id="skills">
+        <h3>Skills</h3>
+        <div class="skill" data-level="90">
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar"><div class="skill-progress" style="width:0%"></div></div>
+        </div>
+        <div class="skill" data-level="85">
+          <span class="skill-name">CSS</span>
+          <div class="skill-bar"><div class="skill-progress" style="width:0%"></div></div>
+        </div>
+        <div class="skill" data-level="75">
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-progress" style="width:0%"></div></div>
+        </div>
+        <div class="skill" data-level="70">
+          <span class="skill-name">UI/UX</span>
+          <div class="skill-bar"><div class="skill-progress" style="width:0%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="qualification">
+      <h3>Qualification</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Degree/Qualification</th>
+            <th>Institution</th>
+            <th>Board</th>
+            <th>Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor of Science (B.Sc.) in Computer Science</td>
+            <td>BIC university</td>
+            <td>PABSON</td>
+            <td>A+</td>
+          </tr>
+          <tr>
+            <td>High School</td>
+            <td>Everest College</td>
+            <td>NEB</td>
+            <td>A+</td>
+          </tr>
+          <tr>
+            <td>Secondary Education</td>
+            <td>Azalea Secondary Boarding School</td>
+            <td>PABSON</td>
+            <td>A+</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="iandh">
+      <h3>Interest & Hobbies</h3>
+      <div class="interest-container">
+        <div class="interest-card">
+          <h4>Research on Technology</h4>
+          <p>I have always had a passion for discovery and science that I want to explore more through higher studies.</p>
+        </div>
+        <div class="interest-card">
+          <h4>Mathematics and Logic</h4>
+          <p>Engaging with mathematical concepts, problem-solving, and logical reasoning has always captured my mind.</p>
+        </div>
+        <div class="interest-card">
+          <h4>Designing and Programming</h4>
+          <p>It is one of my more studious interests in career aspects that I want to master over the years.</p>
+        </div>
+      </div>
+    </section>
+<br>
+    <section id="projects" class="projects-section">
+      <div class="featured"><h3>Featured Projects:</h3></div>
+      <div class="projects-wrapper">
+        <div class="project-card" data-url="https://example.com/weather-live" tabindex="0">
+          <img src="project.png" alt="project" width="350" height="520" />
+          <h4>project1</h4>
+          <p>This is the first project I worked on. It is a weather app which shows the real time weather of the searched location.</p>
+          <div class="buttons">
+            <button class="live open-project">view live</button>
+            <button class="repo">GitHub Repo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<br>
+
+    <section class="media-section">
+      <h3>Media</h3>
+      <div class="media-grid">
+        <video id="sample-video" width="320" height="180" controls>
+          <source src="video.mp4" type="video/mp4" />
+        </video>
+        <audio id="sample-audio" controls>
+          <source src="audio.m4a" type="audio/mpeg" />
+        </audio>
+        <canvas id="sample-canvas" width="320" height="180" aria-label="Sample drawing"></canvas>
+      </div>
+    </section>
+
+    <section class="slider-section">
+      <h3>Gallery</h3>
+      <div class="slider">
+        <button class="slider-btn prev" aria-label="Previous">‹</button>
+        <div class="slides">
+          <img src="slide1.jpeg" alt="slide 1" class="slide active"/>
+          <img src="slide2.jpeg" alt="slide 2" class="slide"/>
+          <img src="slide3.jpeg" alt="slide 3" class="slide"/>
+        </div>
+        <button class="slider-btn next" aria-label="Next">›</button>
+      </div>
+    </section>
+
+    <section class="connect">
+      <h3>connect with me:</h3>
+      <div class="info"><h2>Feel free to contact me if you have any questions.</h2></div>
+      <h3>connect with me, lets make magic</h3>
+      <div class="form">
+        <form id="contact-form" novalidate>
+          <input id="name" name="name" type="text" placeholder="name" required><br>
+          <input id="email" name="email" type="email" placeholder="email" required><br>
+          <textarea id="message" name="message" placeholder="message" required></textarea><br>
+          <button type="submit">send</button>
+        </form>
+        <div id="form-feedback" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer>
+    <div>2025</div>
+    <p>Designed by Shrejal Bhattarai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
